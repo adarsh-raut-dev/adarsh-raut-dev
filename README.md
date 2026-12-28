@@ -1,16 +1,44 @@
-## Hi there 👋
+Hi, I'm Adarsh Raut 👋
 
-<!--
-**adarsh-raut-dev/adarsh-raut-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Generative AI Developer | Python Learner
 
-Here are some ideas to get you started:
+I'm an Electronics and Telecommunication Engineering graduate interested in Software Development and Generative Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently strengthening my Python programming skills and exploring how AI technologies can be used to develop practical applications.
+
+🎯 Career Interests
+
+- Generative AI Application Development
+- Python Development
+- Large Language Model Applications
+- AI-powered Software Solutions
+
+🛠️ Skills & Technologies
+
+- Python (Foundational Knowledge)
+- Generative AI
+- Artificial Intelligence
+- Microsoft Copilot
+
+📚 Currently Learning
+
+- Python Programming
+- Software Development Fundamentals
+- Practical Programming Through Projects
+
+🎓 Education
+
+Bachelor of Engineering – Electronics and Telecommunication Engineering
+
+PR Potential College of Engineering and Management | 2025
+
+📜 Certifications
+
+- Generative AI Coursework – LinkedIn
+- Generative AI Coursework – Microsoft
+
+🤝 Open to Opportunities
+
+Interested in remote internship opportunities in Generative AI, Python Development and Software Development.
+
+I'm always looking to learn, build and improve my technical skills.
